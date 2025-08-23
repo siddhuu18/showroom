@@ -1,0 +1,1165 @@
+
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+	<meta charset="UTF-8">
+	<link rel="shortcut icon" type="image/png" href="images/swamilogo.png"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our college is the only source of enlightenment in this backward rural area. We are trying our level best to push the rural talents in to the main stream of life.">
+	<title>S.V.S.M.D's Polytechnic, Akkalkot</title>
+	<link rel="stylesheet" href="css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link href="https://fonts.googleapis.com/css?family=Roboto+Slab" rel="stylesheet">
+	<link href='http://fonts.googleapis.com/css?family=Open+Sans:600italic,400,800,700,300' rel='stylesheet' type='text/css'>
+	<link href='http://fonts.googleapis.com/css?family=BenchNine:300,400,700' rel='stylesheet' type='text/css'>
+	<script src="https://www.swamipolytechnic.org/js/modernizr.js"></script>
+	<script src="functions.js"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+	
+<script>  
+// show and hide sub menu
+$(function(){
+	$('nav ul li').hover(
+		function () {
+			//show its submenu
+			$('ul', this).slideDown(150);
+		}, 
+		function () {
+			//hide its submenu
+			$('ul', this).slideUp(150);			
+		}
+	);
+});
+//end
+</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+    $("#close_img").click(function(){
+       $(".popup_bottom_panel").hide(1000);
+    });
+});
+</script>
+
+</head>
+<body>
+<style>
+.chairman_img
+{
+	width:100%;
+	border:1px solid yellow;
+}
+ol,ul {
+	list-style:none;
+}
+/*===== nav style ======*/
+#fdw nav select {
+	display:none; /* this is just for the mobile display */
+}
+#fdw nav ul {
+	display:block;
+	z-index:999999;
+	text-align:center;
+}
+#fdw nav ul li {
+	display:inline-block;
+	position:relative;
+	border-right:1px solid #FFFFFF;
+	
+}
+#fdw nav ul li a{
+	padding:8px 10px;
+	font-size:14px;
+	margin-right:7px;
+	cursor:pointer;
+}
+#fdw nav ul li a:link, #fdw nav ul li a:visited {
+	color:#FFFFFF;
+	text-transform:uppercase;
+	display:inline-block;
+	position:relative;
+	margin:5px;
+}
+#fdw nav ul li:hover {
+	
+}
+#fdw nav ul li a:hover, #fdw nav ul li a:active {
+	color:#FFFFFF;
+	text-decoration:none;
+	background-color:#CA1744;
+}
+#fdw nav ul li span {
+	position:absolute;
+	right:-12px;
+	bottom:6px;
+	width:7px;
+	height:8px;
+	margin:0 0 0 3px;
+	float:right;
+	display:block;
+	font:'BenchNine', sans-serif;
+	
+}
+#fdw nav ul li.current {
+	border-bottom:2px solid #FFFFFF;
+	padding:5px;
+}
+#fdw nav ul li.current a {
+	color:White;
+	cursor: default;
+	
+}
+#fdw nav ul li.current a span {
+
+}
+#fdw nav ul li.current ul li a {
+	cursor:pointer;
+
+}
+
+/*===== sub_menu Style =======*/
+#fdw nav ul li ul.sub_menu {
+	position:absolute;
+	top:48px;
+	left:0;
+	margin:0;
+	padding:0;
+	background:#fff;
+	border:1px solid #ececec;
+	border-top:5px solid #e25d29;
+	display:none;
+	z-index:999999;
+    -moz-box-shadow: 0px 6px 7px #121012;
+    -webkit-box-shadow: 0px 6px 7px #121012;
+    box-shadow: 0px 6px 7px #121012;
+	text-align:left;
+
+}
+#fdw nav ul li ul.sub_menu li.arrow_top {
+	position:absolute;
+	top:-24px;
+	left:12px;
+	width:13px;
+	height:8px;
+	display:block;
+	border:none;
+	
+}
+#fdw nav ul li ul.sub_menu li {
+	float:none;
+	margin:0;
+	padding:0;
+	border-bottom:1px solid #ececec;
+}
+#fdw nav ul li ul.sub_menu li a {
+	white-space: nowrap;
+	width: 250px;
+	padding:2px;
+	text-transform:capitalize;
+	color:#333333;
+}
+.sub_menu li a {
+	padding:0px;
+	
+}
+#fdw nav ul li ul.sub_menu li a:hover {
+	background:#f9f9f9;
+	color:#333;
+}
+#fdw nav ul li ul.sub_menu li a.subCurrent {
+	color:#e25d29;
+	cursor:default;
+}
+#fdw nav ul li ul.sub_menu li a.subCurrent:hover {
+	background:none;
+}
+.main-title
+{
+	color:#7FFF00;
+	text-decoration:underline;	
+}
+a:hover
+{
+	color:maroon;
+}
+.blank
+{
+	display:inline-block;
+	width:50px;
+}
+.gallery_img
+{
+	width:500px;
+	border:1px solid #666666;
+	padding:2px;
+	border-radius:15px;
+	margin:15px;
+}
+#titles
+{
+	font-size:35px;
+	color:maroon;
+}
+.profile-image
+{
+	float:right;
+	margin:20px;
+	height:250px;
+	width:200px;
+	border:1px solid #666666;
+	padding:2px;
+	border-radius:15px;
+}
+.data p
+{
+	line-height:25px;
+	color:#FFF;
+	font-size:16px;
+	text-align:justify;
+}
+.parent_data_contnr p
+{
+	line-height:25px;
+	color:White;
+	font-size:16px;
+	text-align:justify;
+}
+.parent_data_contnr
+{
+	line-height:25px;
+	color:White;
+	font-size:16px;
+	text-align:justify;
+	display:inline-table; margin-bottom:20px; 
+	width:650px !important;
+}
+.brd
+{
+	width:600px;
+}
+.para_space
+{
+	margin-left:40px;
+}
+.ta1
+{
+	color:YELLOW;
+}
+.ta2
+{
+	padding:8px 6px 8px 6px;
+	color:#FFF;
+	margin:0px;
+	border-bottom:1px solid #333333;
+	background-color:#0D0D0D;
+	font-size:16px;
+	font-weight:bold;
+}
+.m_scroll{
+	margin-top:12px;
+	display:inline-table;
+}
+.mou_rc_img
+{
+	height:170px;
+	width:100%;
+}
+.fnt
+{
+	font-family:'Roboto Slab';
+	font-size:18px;
+}
+body{
+	font-family:'Roboto Slab' !important;
+}
+table
+{
+	color:#FFFFFF;
+	width:600px;
+	border:white;
+	font-size:18px;
+	padding:5px;
+	text-align:center;
+	margin:auto;
+}
+table tr td
+{
+	padding:5px;
+}
+table thead td
+{
+	padding:5px;
+	text-align:center;
+	background-color:#FFFFFF;
+	color:#C80032;
+	border:1px solid #C80032;
+}
+.nfo
+{
+	text-align:left;
+}
+.img-data-1
+{
+	width:290px;
+	height:290px;
+	display:inline-table;
+	border:1px solid #FFFFFF;
+	padding:1px;
+	border-radius:40px;
+	margin:10px;
+	background-color:#999;
+}
+.img-data-1:hover{
+	border:1px solid ORANGE;
+}
+.line_design
+{
+	height:80px;
+	margin-top:-65px;
+}
+.line_contnr
+{
+	text-align:center; margin-top:20px; width:100%; display:inline-table;
+}
+.gold_lnks
+{
+	color:Gold; font-size:20px;
+}
+.gold_lnks:hover
+{
+	text-decoration:underline;
+	color:Gold;
+}
+.pdf_img
+{
+	height:30px;
+	width:30px;
+	margin-right:10px;
+}
+.staff_contnr
+{
+	font-size:15px;	
+	margin:9px;
+}
+.staff_contnr h3
+{
+	
+}
+.staff_contnr label
+{
+	color:yellow;
+	
+	
+}
+.staff_prof_img
+{
+	height:180px;
+	width:160px;
+	float:left;
+	border:1px solid #FFFFFF;
+	margin-right:8px;
+}
+.link-data
+{
+	color:yellow;
+	padding:5px;
+}
+.img-data
+{
+	height:200px;
+	width:230px;
+	display:inline-table;
+	border:2px solid #DFDFDF;
+	margin:10px;
+	display:inline-table;
+	padding:3px;
+	border-radius:15px;
+}
+.img-data:hover
+{
+    border:2px solid YELLOW;
+    box-shadow:0px 3px 6px 0px Orange;
+}
+.w-img-data
+{
+	height:320px;
+	width:330px;
+	display:inline-table;
+	border:2px solid #DFDFDF;
+	margin:10px;
+	display:inline-table;
+}
+@-webkit-keyframes popup_bottom_panel {
+  0%       { bottom:5px; }
+  25%, 75% { bottom:15px; }
+  50%      { bottom:20px; }
+  100%     {bottom:0;}
+}
+.para
+{
+	display:inline-table;
+	width:20px;
+}
+.menuu_new
+	{
+		width:100%;
+		text-align:left;
+		color:Black;
+		background:#ccc;
+		font-family: 'Roboto Slab', serif;
+		font-size:14px;
+		border:1px solid #ccc;
+		text-decoration:none;
+		padding:8px;
+		margin-top:8px;
+		display:block;
+		border-radius:5px;
+		background:white;
+		box-shadow:0px 0px 5px 1px #666;
+	}
+	.menuu_new:hover
+	{
+		font-size:13px;
+		color:red;
+		box-shadow:0px 0px 7px 1px #FFF;
+		text-align:center;
+		text-transform:uppercase;
+		cursor:pointer;
+		border-bottom:3px solid #333;
+	}
+	.menuu
+	{
+		color:Black;
+		width:190px;
+		text-align:left;
+		font-family: 'Roboto Slab', serif;
+		font-size:16px;
+		border:1px solid #ccc;
+		text-decoration:none;
+		padding:8px;
+		margin-top:5px;
+		display:block;
+		border-radius:10px;
+		background:white;
+		box-shadow:0px 0px 5px 1px #666;		
+	}
+	.menuu:hover
+	{
+		font-size:13px;
+		color:red;
+		box-shadow:0px 0px 7px 1px #FFF;
+		text-align:center;
+		text-transform:uppercase;
+		cursor:pointer;
+		border-bottom:3px solid #333;
+	}
+	.activeed
+	{
+		background-color:black;
+	}
+	.head-title
+	{
+		font-size:60px !important; 
+		margin:15px;
+		border-bottom:1px solid #FFFFFF;
+		color:#FFFFFF;
+		padding-bottom:10px;
+		margin-bottom:35px;
+	}
+	.hod-images
+	{
+		margin:5px;
+		border:1px solid #fff;
+		padding:2px;
+		height:300px;
+		width:330px; 
+	}
+	.f-data
+	{
+		background-color:#FFFFFF;
+		color:#C80032; 
+		
+	}
+	.download-img
+	{
+		height:50px;
+		width:50px;
+	}
+	.download-title
+	{
+		color:yellow;
+	}
+	.v-head
+	{
+		font-size:22px;
+		color:yellow;
+		text-align:left;
+		font-weight:bold;
+	}
+	.gallery-menu
+	{
+		width:230px;
+		color:red;
+		background:#ccc;
+		font-family: 'Roboto Slab', serif;
+		font-size:16px;
+		border:1px solid #ccc;
+		text-decoration:none;
+		padding:8px;
+		margin:5px;
+		border-radius:10px;
+		margin-bottom:10px;
+	
+	}
+	.gallery-subbmenu
+	{
+		width:180px;
+		color:red;
+		background:#aaa;
+		font-family: 'Roboto Slab', serif;
+		font-size:16px;
+		border:1px solid #ccc;
+		text-decoration:none;
+		padding:8px;
+		margin:5px;
+		border-radius:10px;
+		margin-bottom:10px;
+		display:inline-table;
+	}
+	.image_caption
+	{
+		color:white;
+		text-align:center;
+		margin-top:-10px;
+	}
+	.department-main-section
+	{
+		width:100%; 
+		margin:auto;  margin-top:5px;
+		min-height:800px;
+	}
+	.parent_colour
+	{
+		background-color:#0070C0;
+		min-height:550px;
+	}
+	.slide
+	{
+		height:100px;
+		width:100px;
+		display:inline-table;
+	}
+	.bottom_marq_slider
+	{
+		height:140px; width:150px;
+		margin-left:15px;
+		border:1px Dashed #666;
+		border-radius:10px;
+		display:inline-table;
+		color:#FFFFFF;
+		text-align:center;
+	}
+	.bottom_marq_slider img
+	{
+		height:140px; width:150px;
+		border:1px Dashed #666;
+		border-radius:10px;
+		display:inline-table;
+		color:#FFFFFF;
+		text-align:center;
+	}
+	.gallery_img_data_displ
+	{
+	   display:inline-table;color:white;min-height:250px;width:250px; text-align:center;
+	}
+	#myCarousel .carousel-inner img ,.carousel-inner
+	{
+	    width:650px !important; height:400px;border:1px solid #FFFFFF;
+	}
+	#myCarousel .carousel-inner div, #img_pnl
+	{
+	     width:650px !important; height:400px;
+	}
+	#main_ctr
+	{
+	    width:100%; margin:auto; padding:5px;height:195px;
+	}
+	#main_ctr_1
+	{
+	    float:left; font-size:33px; padding-top:0px; text-align:center; font-weight:bold; width:77% !important;
+	}
+	.img_ingale_sir
+	{
+	    float:left; 
+	    height:100px; margin-top:50px;
+		width:95px;
+		margin-left:10px;
+	}
+	.s_swami_logo
+	{
+	    height:100px; margin-top:50px; width:100px;
+	    font-size:50px;
+	}
+	#marquee_t
+	{
+	    padding:5px; height:180px; width:100%; margin:auto;
+	}
+	.one_logo
+	{
+	    height:140px; margin-top:15px; width:135px;
+	    font-size:50px; display:none;
+	}
+.panel_left_menu
+{
+    float:left;
+}
+.princi_img
+{
+    float:left;margin-right:15px; margin-bottom:15px; border:1px solid #FFFFFF; padding:2px; height:280px; width:250px;
+}
+#img_pnl
+{
+    width:865px;
+}
+.carousel-inner
+{
+    width:750px;
+    height:400px;
+}
+.panel-group
+{
+    text-align:left;
+    width:90%;
+}
+.popup_bottom_panel
+{
+   right:4px;
+   bottom:4px;
+   position:fixed;
+   width:250px;
+   height:150px;
+   background-color:#FAFAFA;
+   padding:10px;
+   border-radius:15px;
+   border-bottom-left-radius:0px;
+   border-bottom-right-radius:0px;
+   padding:10px;
+   border:2px solid Orange;
+   z-index:1000;
+   text-align:center;
+   -webkit-animation:bounce 1s infinite;
+}
+.main_data_focus
+{
+    font-size:18px;
+    color:#C80032;
+    font-weight:bold;
+}
+.close_btn
+{
+    border:1px solid #CCCCCC;
+    background-color:#EFEFEF;
+    padding:5px;
+}
+.close_btn:hover
+{
+    border:1px solid #666666;
+    background-color:#DFDFDF;
+}
+.close_icon_n
+{
+    height:25px;
+    width:25px;
+    float:right;
+    margin-top:-10px;
+    margin-right:-10px;
+    cursor:pointer;
+}
+.back_img_contr
+{
+    background-color:#ECEEEF; background-image:url('images/11.jpg'); background-size:100%; text-align:center;
+}
+@media screen and (max-width: 480px) {
+.back_img_contr
+{
+    background-size:100% 100%;
+}	
+    .carousel-inner
+    {
+        width:320px;
+        margin-top:25px;
+        height:300px;
+    }
+    #img_pnl,.brd
+    {
+        width:100%;
+    }
+    #main_ctr,#main_ctr_1
+	{
+	    width:100% !important; 
+	    text-align:center;
+	}
+    #main_ctr
+    {
+        height:auto;  
+        overflow: hidden;
+    }
+	.img_ingale_sir
+	{
+	    float:none;
+	    margin:auto;
+	}
+	.s_swami_logo
+	{
+	    float:none;
+	}
+	nav ul li
+	{
+	    width:42%;
+	}
+	#fdw nav ul li ul.sub_menu li
+	{
+	    width:auto;
+	}
+	#marquee_t
+	{
+	    width:100%;
+	}
+	.s_swami_logo
+	{
+	    display:none;
+	}
+	.one_logo
+	{
+	    display:block;
+	    margin:auto;
+	}
+	.parent_data_contnr
+	{
+	    width:100% !important;
+	}
+	.comn_tab
+	{
+	    width:100%;
+	    font-size:13px;
+	    word-break: break-all;
+	}
+	.department-main-section
+	{
+	    width:100%;   
+	    padding:8px;
+	}
+	.parent_data_contnr
+	{
+	    width:100%;   
+	}
+	.princi_img
+	{
+	    width:90%;   
+	    height:auto;
+	    margin:0px;
+	    margin-top:25px;
+	    margin-left:12px;
+	}
+	
+}
+.navbar-inverse .navbar-nav>li
+{
+	padding:0px;
+}
+.navbar
+{
+	min-height:auto !important;
+}
+.navbar-inverse .navbar-nav>li>a
+{
+	padding:9px 10px 9px 10px;
+	color:white !important;
+	font-weight:bold;
+	border-right:1px solid #FFF;
+}
+.dropdown-menu>li>a
+{
+	padding:10px !important;
+	border-bottom:1px solid #DFDFDF;
+	color:#000;
+	font-weight:bold !important;
+}
+
+/*************Image Slider***************/
+.part1
+{
+    width:20% !important; display:inline-table; float:left; padding:5px 4px 0px 4px; margin-left:6px;
+}
+.part3
+{
+    width:21% !important; display:inline-table; margin-left:5px;
+}
+#myCarousel
+{
+    max-width:535px; border:1px solid yellow; margin-top:0px; height:350px !important;
+}
+#myCarousel .carousel-inner
+{
+    height:350px !important; max-width:535px;
+}
+#myCarousel .carousel-inner .inside_imgs
+{
+    width:535px !important; height:350px !important;
+}
+
+@media screen and (max-width: 480px) {
+    .mn_mnu li
+{
+    width:100%;
+}
+    #myCarousel
+    {
+        width:400px !important;
+    }
+    .carousel-inner
+    {
+        width:400px !important;
+    }
+    .inside_imgs
+    {
+        width:300px !important;
+    }
+    .part1 , .part3
+    {
+        width:97% !important;
+    }
+}
+</style>
+    
+    <link href="https://fonts.googleapis.com/css?family=Anton|Archivo+Black|Patua+One" rel="stylesheet" />
+
+    <link href="css/responsive.css" rel="stylesheet" type="text/css" />
+
+<div class="container" style="padding:0px; text-align:center !important;">
+	<div class="back_img_contr">
+		<div id="main_ctr" style="border:1px solid white; text-align:center !important;">
+			<a href="index.html"><img src="images/swamilogo.png" class="img_ingale_sir" /></a>
+			<div id="main_ctr_1">
+			<a href="index.html" style="color:Yellow;  text-shadow:2px 1px #FF7F27; linear-gradient(blue, pink); font-weight:bold; margin-bottom:0px;font-family: 'Archivo Black', sans-serif; font-size:25px;">SVSMD's</a>
+				
+			<p style="font-size:14px; color:Yellow;  text-shadow:1px 0px #FF7F27; margin-bottom:-10px; margin-top:0px;">SHRI. VATVRUKSHA SWAMI MAHARAJ DEVASTHAN'S</p>
+			<a href="index.html" style="color:#FFF; font-weight:bold; text-transform:uppercase; font-size:30px; margin-top:-15px; line-height:20px !important;">Kai. Kalyanrao(Balasaheb) Ingale Polytechnic, Akkalkot</a> 
+			<p style="font-size:13px; color:#FFFCCC;">
+			Addr. - 604/2, NEAR BHAKTA NIWAS, GANGAPUR ROAD, AKKALKOT. DIST:-SOLAPUR, State : Maharashtra-413216. 
+			<br /> Phone : 02181 221321 , Email : swamipolytechnic@gmail.com</p>
+			</div>
+			<a href="index.html"><img src="images/Founder%20Chairman.png" class="s_swami_logo" /></a>
+			<a href="index.html"><img src="images/Founder%20Chairman.png" class="one_logo" /></a>
+		</div>
+	</div>
+	
+<nav class="navbar navbar-inverse" style="margin-bottom:0px; background-color:#000; border:1px solid #0070C0; text-align:center;">
+  <div class="container-fluid" style="text-align:center;">
+    <ul class="nav navbar-nav mn_mnu" style="text-align:center;">
+		<!--<i class="fa fa-home" aria-hidden="true" style="color:#FFF; font-size:20px;"></i>-->
+	<li><a href="index.php.html">HOME</a></li>
+	  <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">ABOUT US<span class="caret"></span></a>
+		<ul class="dropdown-menu">
+			<li><a href="about-us.php.html" style="text-transform:uppercase;">ABOUT SVSMD'S TRUST</a></li>
+			<li><a href="about-clg.php.html" style="text-transform:uppercase;">ABOUT INSTITUTE</a></li>
+			<li><a href="chairman-message.php.html" style="text-transform:uppercase;">CHAIRMAN MESSAGE</a></li>
+			<!--<li><a href="/managing-director.php" >Managing Director’s Message</a></li>-->
+			<li><a href="board-of-director.php.html" style="text-transform:uppercase;">Board Of Director’s</a></li>
+			<li><a href="prinicipal-message.php.html" style="text-transform:uppercase;">Principal Message</a></li>
+			<li><a href="governing-body.php.html" style="text-transform:uppercase;">GOVERNING BODY</a></li>
+			<li><a href="vision-mission.php.html" style="text-transform:uppercase;">VISION & MISSION</a></li>
+			<li><a href="courses-offered.php.html" style="text-transform:uppercase;">Courses Offered</a></li>
+			<li><a href="msbte-approved.php.html" style="text-transform:uppercase;">Our Staff</a></li>
+			<li><a href="committee.php.html" style="text-transform:uppercase;">Committee</a></li>
+		</ul>
+		</li>
+		
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">DEPARTMENT<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+					<li><a href="computer-engineering.php.html" style="text-transform:uppercase;">Computer Engineering</a></li>
+					<li><a href="civil-engineering.php.html" style="text-transform:uppercase;">Civil Engineering</a></li>
+					<li><a href="mechanical-engineering.php.html" style="text-transform:uppercase;">Mechanical Engineering</a></li>
+					<li><a href="e-and-tc-engineering.php.html" style="text-transform:uppercase;">E & TC Engineering</a></li>
+					<li><a href="applied-science.php.html" style="text-transform:uppercase;">Humanities And Science</a></li>
+					<li><a href="administrative.php.html" style="text-transform:uppercase;">Administrative</a></li>
+				</ul>
+				</li>	
+								
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">ACADEMICS<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li class="arrow_top"></li>
+				<!--<li><a href="/iqac-contents.php">IQAC</a></li>-->
+				<li><a href="admission-procedure.php.html">ADMISSION PROCEDURE RULES</a></li>
+				<li><a href="rule-and-regulation.php.html">RULES & REGULATIONS</a></li>
+				<li><a href="academic-calender.php.html">INSTITUTE ACADEMIC CALENDER</a></li>
+				<li><a href="examination-section.php.html">EXAMINATION SECTION</a></li>
+				<li><a href="tpo.php.html">TRAINING & PLACEMENT CELL</a></li>
+				<li><a href="achievements.php.html">ACADEMICS RESULT & ACHIEVEMENTS</a></li>
+				<li><a href="policies.php.html">INSTITUTE RULES & POLICIES</a></li>
+			</ul>
+		</li>
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">DOWNLOADS<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li class="arrow_top"></li>
+				<li><a href="download-curriculum.php.html">CURRICULUM</a></li>
+				<li><a href="academic-calenders.php.html">MSBTE ACADEMIC CALENDERS</a></li>
+				<li><a href="sample-question-paper.php.html">SAMPLE QUESTION PAPER</a></li>
+				<li><a href="learning-resources.php.html">LEARNING RESOURCES</a></li>
+				<li><a href="proforms.php.html">PROFORMS</a></li>
+				<li><a href="news-letter.php.html">NEWS LETTER</a></li>
+				<li><a href="mandatory-disclosure.php.html">MANDATORY DISCLOSURE</a></li>
+				<li><a href="aicte-approval.php.html">AICTE APPROVAL</a></li>
+				<li><a href="audit-reports.php.html">AUDIT REPORTS</a></li>
+				<li><a href="any-other.php.html">ANY OTHER</a></li>
+			</ul>
+		</li>
+							
+									
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">FACILITIES<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li class="arrow_top"></li>
+				<li><a href="library.php.html">LIBRARY</a></li>
+				<li><a href="computing-facility.php.html">COMPUTING FACILITY</a></li>
+				<li><a href="language-lab.php.html">LANGUAGE LAB</a></li>
+				<li><a href="workshop.php.html">WORKSHOP </a></li>
+				<li><a href="boy-hostel.php.html">BOY'S HOSTEL</a></li>
+				<li><a href="canteen.php.html">CANTEEN</a></li>
+				<li><a href="sport-facility.php.html">SPORTS FACILITY</a></li>
+			</ul>
+		</li>
+	
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">GALLERY<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li class="arrow_top"></li>
+				<li><a href="gallery.php.html" style="text-transform:uppercase;">Image Gallery</a></li>
+				<li><a href="activity.php.html">ACTIVITIES</a></li>
+				<li><a href="gallery/zAAW8bEZJt.pdf" target="_blank" style="text-transform:uppercase;">Infrastructure</a></li>	
+			</ul>
+		</li>
+		<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="eandtc-category-images.php%3Fcategory=OTHER%20EVENTS.html#">ALUMNI<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li class="arrow_top"></li>
+				<li><a href="aim-and-objective.php.html" style="text-transform:uppercase;">Aims And Objective</a></li>
+				<li><a href="membership-fee.php.html" style="text-transform:uppercase;">Membership Fee</a></li>
+				<li><a href="executive-committee.php.html" style="text-transform:uppercase;">Executive Committee</a></li>
+				<li><a href="alumni-gallery.php.html">GALLERY</a></li>
+			</ul>
+		</li>
+		<li><a href="contact-us.php.html">CONTACT US</a></li>
+    </ul>
+  </div>
+</nav>
+  
+	
+	<marquee style="background-color:#FAFAFA; padding:5px; margin-bottom:-5px;" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" scrollamount="7">
+									<a href="notice/58tEJWgWrh.pdf" target="_blank" style="color:#0070C0; font-weight:bold; margin-left:15px;"><img src="images/newicon.gif" />MSBTE A.Y. 2024-25 Academic Calendar</a>
+						</marquee>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>			
+</div>			
+		
+
+<html>
+<head>
+
+	  <!-- Custom -->
+	 <link href="css/styles.css" type="text/css" media="all" rel="stylesheet" />
+	  <script src="js/app.js"></script>
+
+</head> 
+<div class="parent_colour container">
+					
+	<div class="department-main-section">	
+		<br />
+		<center><h2 class="head-title">e & tc Engineering Faculty</h2>
+		
+		<div class="panel_left_menu">
+	<a href="eandtc-hod-desk.php.html" class="menuu">HOD Desk</a>
+	<a href="eandtc-vision-mission.php.html" class="menuu">Vision-Mission PEO's</a>
+	<a href="https://www.swamipolytechnic.org/department-cos-pos.php?dept_name=Electronics&#32;And&#32;&#32;Telecommunication&#32;Engineering" class="menuu">PO's & PSO's</a>
+	<a href="eandtc-advisory.php.html" class="menuu">Course Contents</a>
+	<a href="eandtc-faculty.php.html" class="menuu">Faculty</a>
+	<a href="eandtc-laboratories.php.html" class="menuu">Laboratories</a>
+	<a href="eandtc-academic-calender.php.html" class="menuu">Department Academic Calender</a>
+	<a href="eandtc-time-table.php.html" class="menuu">Time Table</a>
+	<a href="eandtc-result.php.html" class="menuu">Results</a>
+	<a href="eandtc-activities.php.html" class="menuu">All Activities</a>
+	<a href="eandtc-newsletter.php.html" class="menuu">Newsletters</a>
+	<a href="eandtc-gallery.php.html" class="menuu">Gallery</a>
+</div>
+
+		
+<div style="display:inline-table; margin-bottom:20px;">
+
+<div class="parent_data_contnr" >
+
+				
+					<!--			<div style="display:inline-table;float:left;">
+				<a href="/eandtc-gallery.php" class="gallery-menu">Show All</a>
+				<a href="/eandtc-event.php" class="gallery-menu">Event</a>
+				<a href="/eandtc-guest-lecture.php" class="gallery-menu">Guest Lecture</a>
+				<a href="/eandtc-tour-trip.php" class="gallery-menu">Tour / Trip</a>
+				<a href="/eandtc-anyother.php" class="gallery-menu">Any Other</a>
+			</div>
+
+-->
+					
+					
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/v4UMJ9dMie.jpeg" target="_blank" ><img src="gallery/v4UMJ9dMie.jpeg" class="img-data"></a>
+						<p class="image_caption"><center>Welcome funtion </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/hZiMpdcdqg.jpg" target="_blank" ><img src="gallery/hZiMpdcdqg.jpg" class="img-data"></a>
+						<p class="image_caption"><center>Paper presentation </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/cMCuiOt1IZ.jpg" target="_blank" ><img src="gallery/cMCuiOt1IZ.jpg" class="img-data"></a>
+						<p class="image_caption"><center>Paper presentation2 </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/XDbe7PRKt0.jpeg" target="_blank" ><img src="gallery/XDbe7PRKt0.jpeg" class="img-data"></a>
+						<p class="image_caption"><center>Aptitude Test </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/L7BYmZ75NP.jpeg" target="_blank" ><img src="gallery/L7BYmZ75NP.jpeg" class="img-data"></a>
+						<p class="image_caption"><center>Aptitude Test2 </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/CQiUjhTPNQ.jpg" target="_blank" ><img src="gallery/CQiUjhTPNQ.jpg" class="img-data"></a>
+						<p class="image_caption"><center>Welcome Funtion </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/O6VmCMDN8j.jpeg" target="_blank" ><img src="gallery/O6VmCMDN8j.jpeg" class="img-data"></a>
+						<p class="image_caption"><center>Quiz Competetion </center></p>		
+					</div>
+			
+						<div style="display:inline-table;color:white" >
+						<a href="gallery/Ikz0tixEL4.jpeg" target="_blank" ><img src="gallery/Ikz0tixEL4.jpeg" class="img-data"></a>
+						<p class="image_caption"><center>Quiz Competetion2 </center></p>		
+					</div>
+			
+		
+						</div>
+				</div>
+				
+			
+				</div>
+			</div>
+		
+</div>
+
+
+	
+<style>
+blink {
+    -webkit-animation: 2s linear infinite condemned_blink_effect; // for android
+    animation: 2s linear infinite condemned_blink_effect;
+}
+@-webkit-keyframes condemned_blink_effect { // for android
+    0% {
+        visibility: hidden;
+    }
+    50% {
+        visibility: hidden;
+    }
+    100% {
+        visibility: visible;
+    }
+}
+@keyframes condemned_blink_effect {
+    0% {
+        visibility: hidden;
+    }
+    50% {
+        visibility: hidden;
+    }
+    100% {
+        visibility: visible;
+    }
+}
+</style>
+<div class="popup_bottom_panel">
+    <img src="images/new_icon.gif" style="height:75px; float:left; margin-left:-50px; margin-top:-37px;" />
+    <img src="images/icona.png" id="close_img" class="close_icon_n" />
+            <a href="https://online.msbte.co.in/msbte24/reportsindex.php?act=time_table_w&sub=print_tt">
+        <div class="main_data_focus"><blink style="display:inline-table; width:100%;">Final Time Table Summer -2025 Examination</blink></div>
+        </a>
+    </div>
+
+<style>
+    .soc_media_icons
+    {
+        height:40px;
+        width:40px;
+        padding:2px;
+        margin-top:5px;
+		margin-left:5px;
+        border:1px solid #DFDFDF;
+    }
+    .soc_media_icons:hover
+    {
+        border:1px solid #CCCCCC;
+    }
+    .bottom_marq_slider
+    {
+        color:#333AA5;
+    }
+</style>
+
+<div class="container" style="background-color:#B2CDE0;">
+  <center>
+	<marquee id="marquee_t" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" scrollamount="7">	
+      <a href="https://msbte.org.in/"><div class="bottom_marq_slider"><img src="images/msbte.jpg" /><br />MSBTE</div></a>
+      <a href="http://www.dtemaharashtra.gov.in"><div class="bottom_marq_slider"><img src="images/dte.jpg" /><br />DTE</div></a>
+      <a href="http://www.swamipolytechnic.org.in/computer-engineering.php"><div class="bottom_marq_slider"><img src="images/computerdeptlogo.jpg" /><br />COMPUTER ENGG.</div></a>
+      <a href="http://www.swamipolytechnic.org.in/e-and-tc-engineering.php"><div class="bottom_marq_slider"><img src="images/EJ%20DEPT%20Logo.png" /><br />E & TC ENGG.</div></a>
+      <a href="http://www.swamipolytechnic.org.in/civil-engineering.php"><div class="bottom_marq_slider"><img src="images/CIVIL%20DEPT%20LOGO.jpg" /><br />CIVIL ENGG.</div></a>      
+      <a href="http://www.swamipolytechnic.org.in/mechanical-engineering.php"><div class="bottom_marq_slider"><img src="images/ME%20DEPT%20LOGO.jpg" /><br />MECHANICAL ENGG.</div></a>
+   </marquee>
+   </center>
+</div>
+
+	<div >
+	<!-- footer starts here -->
+	<footer class="footer clearfix">
+		<div class="container" style="background-color:#0D0D0D;">
+			
+			<div class="row">
+				<div class="col-xs-4 footer-para">
+					<p style="font-weight:100;font-family:'Roboto Slab';font-size:13px; color:#FFF" class="fnt">All Rights Reserved @ S. V. S. M. D's K.K.I. Polytechnic, Akkalkot.  <br /> Best Viewed at 1024 X 768 Resolution, <br />Browser Support : Chrome, Mozilla</p>
+				</div>
+				<div class="col-xs-4 text-center" style="padding-top:20px;">
+					<a href="https://www.facebook.com/svsmds.kkipolytechnicakkalkot.7" target="_blank"><img src="images/fb.png" class="soc_media_icons" /></a>
+					<a href="https://www.youtube.com/channel/UCxONG0QhfGBsf-g_A9nxr9A" target="_blank"><img src="images/youtube-icon.jpg" class="soc_media_icons" /></a>
+					<a href="https://www.instagram.com/svsmd_kki_polytechnic/" target="_blank"><img src="images/instagram.jpg" class="soc_media_icons" /></a>
+					<a href="https://goo.gl/maps/qf4yhsVNk99brQNN7" target="_blank"><img src="images/googlepulus.png" class="soc_media_icons" /></a>
+					<div style="margin-top:10px;">
+					<span style="font-weight:bold;font-family:'Roboto Slab';font-size:15px; color:Orange;" >WEBSITE VISITS - 2126408</span>
+					</div>
+				</div>
+				<div class="col-xs-4 text-right" >
+					<p style="font-weight:100;font-family:'Roboto Slab';font-size:13px; text-align:center; color:#FFF" class="fnt">DESIGNED & DEVELOPED BY <br /> <a href="http://www.dreamtechnology.in" target="_blank" style="color:#FFF">DREAM TECHNOLOGY</a><a href="http://www.swamipolytechnic.org.in/computer-engineering.php" style="color:#FFF"> & COMPUTER DEPARTMENT</a></p>
+				</div>
+			</div>
+		</div>
+	</footer>
+	</div>
+	<!-- script tags
+	============================================================= -->
+	<script src="https://www.swamipolytechnic.org/js/jquery-2.1.1.js"></script>
+	<script src="https://www.swamipolytechnic.org/js/gmaps.js"></script>
+	<script src="https://www.swamipolytechnic.org/js/smoothscroll.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/custom.js"></script>
+	
+
+</html>
+

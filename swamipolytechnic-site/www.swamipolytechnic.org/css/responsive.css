@@ -1,0 +1,16 @@
+.panel_left_menu
+{
+    float:left;
+}
+@media screen and (max-width: 480px) {
+.panel_left_menu
+{
+    width:100%;
+}
+.comn_tab
+{
+    width:100%;
+}
+
+
+}
